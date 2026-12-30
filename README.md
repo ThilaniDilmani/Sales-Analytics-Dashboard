@@ -1,6 +1,7 @@
 # 📊 Superstore Sales Dashboard
 
 An interactive dashboard for exploring sales, profit and orders across the United States, built with Python, Streamlit and Plotly on the Sample Superstore dataset.
+
 **Live demo:** [open the dashboard](https://thilani-sales-dashboard.streamlit.app/)
 
 ## Features
