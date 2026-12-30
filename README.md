@@ -2,8 +2,6 @@
 
 An interactive dashboard for exploring sales, profit and orders across the United States, built with Python, Streamlit and Plotly on the Sample Superstore dataset.
 
-![Dashboard screenshot](images/dashboard.png)
-
 ## Features
 
 - **Five KPI cards:** total sales, total profit, orders, profit margin and average order value
